@@ -4,23 +4,23 @@
   <clipPath id="bar"><rect x="25" y="62" width="750" height="10" rx="5"/></clipPath>
   <rect x="25" y="62" width="750" height="10" rx="5" fill="#eff2f5"/>
   <g clip-path="url(#bar)">
-  <rect x="25.00" y="62" width="375.13" height="10" fill="#3178c6"/>
-  <rect x="400.13" y="62" width="300.40" height="10" fill="#3572A5"/>
-  <rect x="700.52" y="62" width="49.49" height="10" fill="#f1e05a"/>
-  <rect x="750.01" y="62" width="17.61" height="10" fill="#ff5a03"/>
-  <rect x="767.63" y="62" width="4.06" height="10" fill="#89e051"/>
-  <rect x="771.69" y="62" width="3.31" height="10" fill="#dea584"/>
+  <rect x="25.00" y="62" width="347.76" height="10" fill="#3178c6"/>
+  <rect x="372.76" y="62" width="331.79" height="10" fill="#3572A5"/>
+  <rect x="704.56" y="62" width="45.88" height="10" fill="#f1e05a"/>
+  <rect x="750.44" y="62" width="16.33" height="10" fill="#ff5a03"/>
+  <rect x="766.77" y="62" width="5.16" height="10" fill="#89e051"/>
+  <rect x="771.93" y="62" width="3.07" height="10" fill="#dea584"/>
   </g>
   <circle cx="30" cy="100" r="5" fill="#3178c6"/>
-  <text x="41" y="104" font-size="13" fill="#1f2328">TypeScript <tspan fill="#59636e">50.0%</tspan></text>
+  <text x="41" y="104" font-size="13" fill="#1f2328">TypeScript <tspan fill="#59636e">46.4%</tspan></text>
   <circle cx="280" cy="100" r="5" fill="#3572A5"/>
-  <text x="291" y="104" font-size="13" fill="#1f2328">Python <tspan fill="#59636e">40.1%</tspan></text>
+  <text x="291" y="104" font-size="13" fill="#1f2328">Python <tspan fill="#59636e">44.2%</tspan></text>
   <circle cx="530" cy="100" r="5" fill="#f1e05a"/>
-  <text x="541" y="104" font-size="13" fill="#1f2328">JavaScript <tspan fill="#59636e">6.6%</tspan></text>
+  <text x="541" y="104" font-size="13" fill="#1f2328">JavaScript <tspan fill="#59636e">6.1%</tspan></text>
   <circle cx="30" cy="126" r="5" fill="#ff5a03"/>
-  <text x="41" y="130" font-size="13" fill="#1f2328">Astro <tspan fill="#59636e">2.3%</tspan></text>
+  <text x="41" y="130" font-size="13" fill="#1f2328">Astro <tspan fill="#59636e">2.2%</tspan></text>
   <circle cx="280" cy="126" r="5" fill="#89e051"/>
-  <text x="291" y="130" font-size="13" fill="#1f2328">Shell <tspan fill="#59636e">0.5%</tspan></text>
+  <text x="291" y="130" font-size="13" fill="#1f2328">Shell <tspan fill="#59636e">0.7%</tspan></text>
   <circle cx="530" cy="126" r="5" fill="#dea584"/>
   <text x="541" y="130" font-size="13" fill="#1f2328">Rust <tspan fill="#59636e">0.4%</tspan></text>
 </svg>
