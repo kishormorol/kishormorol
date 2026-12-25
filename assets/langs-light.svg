@@ -4,17 +4,17 @@
   <clipPath id="bar"><rect x="25" y="62" width="750" height="10" rx="5"/></clipPath>
   <rect x="25" y="62" width="750" height="10" rx="5" fill="#eff2f5"/>
   <g clip-path="url(#bar)">
-  <rect x="25.00" y="62" width="367.48" height="10" fill="#3178c6"/>
-  <rect x="392.48" y="62" width="301.75" height="10" fill="#3572A5"/>
-  <rect x="694.23" y="62" width="56.29" height="10" fill="#f1e05a"/>
-  <rect x="750.52" y="62" width="17.25" height="10" fill="#ff5a03"/>
-  <rect x="767.78" y="62" width="3.98" height="10" fill="#89e051"/>
-  <rect x="771.75" y="62" width="3.25" height="10" fill="#dea584"/>
+  <rect x="25.00" y="62" width="365.56" height="10" fill="#3178c6"/>
+  <rect x="390.56" y="62" width="304.10" height="10" fill="#3572A5"/>
+  <rect x="694.66" y="62" width="55.99" height="10" fill="#f1e05a"/>
+  <rect x="750.65" y="62" width="17.16" height="10" fill="#ff5a03"/>
+  <rect x="767.81" y="62" width="3.96" height="10" fill="#89e051"/>
+  <rect x="771.77" y="62" width="3.23" height="10" fill="#dea584"/>
   </g>
   <circle cx="30" cy="100" r="5" fill="#3178c6"/>
-  <text x="41" y="104" font-size="13" fill="#1f2328">TypeScript <tspan fill="#59636e">49.0%</tspan></text>
+  <text x="41" y="104" font-size="13" fill="#1f2328">TypeScript <tspan fill="#59636e">48.7%</tspan></text>
   <circle cx="280" cy="100" r="5" fill="#3572A5"/>
-  <text x="291" y="104" font-size="13" fill="#1f2328">Python <tspan fill="#59636e">40.2%</tspan></text>
+  <text x="291" y="104" font-size="13" fill="#1f2328">Python <tspan fill="#59636e">40.5%</tspan></text>
   <circle cx="530" cy="100" r="5" fill="#f1e05a"/>
   <text x="541" y="104" font-size="13" fill="#1f2328">JavaScript <tspan fill="#59636e">7.5%</tspan></text>
   <circle cx="30" cy="126" r="5" fill="#ff5a03"/>
