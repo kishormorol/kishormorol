@@ -4,9 +4,9 @@
   <clipPath id="bar"><rect x="25" y="62" width="750" height="10" rx="5"/></clipPath>
   <rect x="25" y="62" width="750" height="10" rx="5" fill="#eff2f5"/>
   <g clip-path="url(#bar)">
-  <rect x="25.00" y="62" width="366.21" height="10" fill="#3178c6"/>
-  <rect x="391.21" y="62" width="303.30" height="10" fill="#3572A5"/>
-  <rect x="694.51" y="62" width="56.09" height="10" fill="#f1e05a"/>
+  <rect x="25.00" y="62" width="366.19" height="10" fill="#3178c6"/>
+  <rect x="391.19" y="62" width="303.32" height="10" fill="#3572A5"/>
+  <rect x="694.52" y="62" width="56.09" height="10" fill="#f1e05a"/>
   <rect x="750.61" y="62" width="17.19" height="10" fill="#ff5a03"/>
   <rect x="767.80" y="62" width="3.96" height="10" fill="#89e051"/>
   <rect x="771.76" y="62" width="3.24" height="10" fill="#dea584"/>
