@@ -2,6 +2,8 @@
 
 📍 **New York** | 🔬 **AI Safety & Agents Researcher** | 🛠️ **Open-Source Builder**
 
+Founder of **[ELITE Research Lab](https://elitelab.ai)** and **[Newfound Labs](https://newfoundlabs.dev)**.
+
 I build open tools for researchers and study how language models behave when the stakes are real.
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -25,7 +27,6 @@ I build open tools for researchers and study how language models behave when the
 
 ### Research Tools & Platforms
 
-- 🔭 **[ResearchScope](https://kishormorol.github.io/ResearchScope/)** — open research intelligence for CS papers, with data on 🤗 [researchscope-papers](https://huggingface.co/datasets/kishormorol/researchscope-papers)
 - 🔍 **[CiteLens](https://kishormorol.github.io/CiteLens/)** — finds the citing papers that matter most, ranked by impact and influence
 - 🇧🇩 **[BanglaNLP Hub](https://kishormorol.github.io/BanglaNLP-Hub/)** — community catalog of Bangla NLP papers, datasets, models and benchmarks
 - 🧠 **[thinkdiff](https://thinkdiff.vercel.app)** — compare LLM reasoning traces side by side: how Claude, DeepSeek and GPT think through the same problem
@@ -37,15 +38,17 @@ I build open tools for researchers and study how language models behave when the
 
 ### AI Agent Tools & Skills
 
-- ⚡ **[cli-faq-shortcuts](https://github.com/kishormorol/cli-faq-shortcuts)** — turn repeated Claude Code, Codex and Cursor prompts into reusable slash commands
-- 🌙 **[nightaudit](https://github.com/kishormorol/nightaudit)** — read-only reviews of your projects while you sleep, one digest every morning
-- 🧭 **[Agent Command Atlas](https://kishormorol.github.io/agent-command-atlas/)** — searchable atlas of commands, flags and shortcuts across Claude Code, Codex, Gemini CLI, Cursor, Copilot CLI and Muse Code
-- 🎯 **[SkillsAllYouNeed](https://kishormorol.github.io/SkillsAllYouNeed/)** — every first-party skill and tool across 13 AI ecosystems
-- 🛠️ **[Karigor](https://karigor-ten.vercel.app)** — a team of AI agents that takes a plain-language idea to deployed, maintained software, with a zero-cost path at every step
+- ⚖️ **[ineedsilence](https://github.com/kishormorol/ineedsilence)** — agent skill: three AI judges from three vendors review a document over three rounds until all sign off
+- 🛠️ **[Nirmito](https://karigor-ten.vercel.app)** — a team of AI agents that takes a plain-language idea to deployed, maintained software, with a zero-cost path at every step
 - 🔬 **[VibeScope](https://vibescope-one.vercel.app)** — see how your code was built: an explorable map of the technologies, architecture and decisions in an AI-written codebase
-- 📐 **[promptlean](https://kishormorol.github.io/promptlean/)** — token-efficient prompt library: 120 prompts, 3 variants each (Lean / Balanced / Max Quality)
+- 📐 **[promptlean](https://newfound-labs.github.io/promptlean/)** — token-efficient prompt library: 120 prompts, 3 variants each (Lean / Balanced / Max Quality)
 - 💥 **[blast-radius](https://github.com/kishormorol/blast-radius)** — agent skill: classify every affected row before a bulk write touches any of them
 - 🔁 **[promptalias](https://kishormorol.github.io/promptalias/)** — reusable prompts as Agent Skills for Claude Code, Codex and Cursor
+
+### Learning & Community
+
+- ⏱️ **[Operation 1K](https://operation-1k.vercel.app)** — study tracker for 1,000 focused hours to AI engineer: 26 weeks, 656 dated tasks, 253 LeetCode problems
+- 🐶 **[sponsor-the-long-wait](https://github.com/kishormorol/sponsor-the-long-wait)** — sponsor a rescued pet's wait by the month, with an in-browser adoption-wait model
 
 ### Contributions
 
@@ -99,13 +102,14 @@ Also on 🤗 Spaces: [Song2Sheet](https://huggingface.co/spaces/kishormorol/song
 
 ## Recognition
 
-- **91+ publications** · **980+ citations** · **h-index 14** on [Google Scholar](https://scholar.google.com/citations?user=pjn3jg4AAAAJ)
+- **91+ publications** · **1000+ citations** · **h-index 14** on [Google Scholar](https://scholar.google.com/citations?user=pjn3jg4AAAAJ)
 - Open datasets powering research on [Hugging Face](https://huggingface.co/kishormorol)
 - Tools used across Claude Code, Codex, Cursor and Gemini CLI ecosystems
 
 ## Connect
 
-[![Website](https://img.shields.io/badge/-kishormorol.github.io-0969DA?style=flat-square&logo=googlechrome&logoColor=white)](https://kishormorol.github.io)
+[![ELITE Research Lab](https://img.shields.io/badge/-ELITE_Research_Lab-0969DA?style=flat-square)](https://elitelab.ai)
+[![Newfound Labs](https://img.shields.io/badge/-Newfound_Labs-111827?style=flat-square)](https://newfoundlabs.dev)
 [![Google Scholar](https://img.shields.io/badge/-Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=pjn3jg4AAAAJ)
 [![Hugging Face](https://img.shields.io/badge/-Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/kishormorol)
 [![X](https://img.shields.io/badge/-@kishormorol-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/kishormorol)
