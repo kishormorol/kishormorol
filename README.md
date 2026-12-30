@@ -17,18 +17,19 @@ I build open tools for researchers and study how language models behave when the
 
 ## Start Here
 
-- 🔭 **[ResearchScope](https://kishormorol.github.io/ResearchScope/)** (110+ ⭐) — open research intelligence for CS papers: what matters, who drives it, what to read first
+- 🔭 **[ResearchScope](https://newfound-labs.github.io/ResearchScope/)** (110+ ⭐) — open research intelligence for CS papers: what matters, who drives it, what to read first
 - ⚡ **[cli-faq-shortcuts](https://github.com/kishormorol/cli-faq-shortcuts)** (130+ ⭐) — turn repeated prompts into slash commands, mined from your own Claude Code history
 - 🌙 **[nightaudit](https://github.com/kishormorol/nightaudit)** (30+ ⭐) — your AI works the night shift: read-only reviews, one digest every morning
-- 🧭 **[Agent Command Atlas](https://kishormorol.github.io/agent-command-atlas/)** (20+ ⭐) — searchable atlas of commands across 6 AI coding agents
-- 🎯 **[SkillsAllYouNeed](https://kishormorol.github.io/SkillsAllYouNeed/)** (25+ ⭐) — directory of every first-party skill across 13 AI ecosystems
+- 🧭 **[Agent Command Atlas](https://newfound-labs.github.io/agent-command-atlas/)** (20+ ⭐) — searchable atlas of commands across 6 AI coding agents
+- 🎯 **[SkillsAllYouNeed](https://newfound-labs.github.io/SkillsAllYouNeed/)** (25+ ⭐) — directory of every first-party skill across 13 AI ecosystems
 
 ## Current Projects
 
 ### Research Tools & Platforms
 
-- 🔍 **[CiteLens](https://kishormorol.github.io/CiteLens/)** — finds the citing papers that matter most, ranked by impact and influence
+- 🔍 **[CiteLens](https://newfound-labs.github.io/CiteLens/)** — finds the citing papers that matter most, ranked by impact and influence
 - 🇧🇩 **[BanglaNLP Hub](https://kishormorol.github.io/BanglaNLP-Hub/)** — community catalog of Bangla NLP papers, datasets, models and benchmarks
+- 💡 **[Out of Tokens](https://newfound-labs.github.io/out-of-tokens/)** — share an idea you can't afford to build (LLM API or GPU costs) and keep the credit
 - 🧠 **[thinkdiff](https://thinkdiff.vercel.app)** — compare LLM reasoning traces side by side: how Claude, DeepSeek and GPT think through the same problem
 - 🎓 **[GradTracker](https://gradtracker-nu.vercel.app)** — community tracker for Fall 2027 PhD/MS applicants: professor openings and fee-waiver webinars
 
@@ -39,11 +40,11 @@ I build open tools for researchers and study how language models behave when the
 ### AI Agent Tools & Skills
 
 - ⚖️ **[ineedsilence](https://github.com/kishormorol/ineedsilence)** — agent skill: three AI judges from three vendors review a document over three rounds until all sign off
-- 🛠️ **[Nirmito](https://karigor-ten.vercel.app)** — a team of AI agents that takes a plain-language idea to deployed, maintained software, with a zero-cost path at every step
+- 🛠️ **[Nirmito](https://nirmito.org)** — a team of AI agents that takes a plain-language idea to deployed, maintained software, with a zero-cost path at every step
 - 🔬 **[VibeScope](https://vibescope-one.vercel.app)** — see how your code was built: an explorable map of the technologies, architecture and decisions in an AI-written codebase
 - 📐 **[promptlean](https://newfound-labs.github.io/promptlean/)** — token-efficient prompt library: 120 prompts, 3 variants each (Lean / Balanced / Max Quality)
 - 💥 **[blast-radius](https://github.com/kishormorol/blast-radius)** — agent skill: classify every affected row before a bulk write touches any of them
-- 🔁 **[promptalias](https://kishormorol.github.io/promptalias/)** — reusable prompts as Agent Skills for Claude Code, Codex and Cursor
+- 🔁 **[promptalias](https://newfound-labs.github.io/promptalias/)** — reusable prompts as Agent Skills for Claude Code, Codex and Cursor
 
 ### Learning & Community
 
