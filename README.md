@@ -47,7 +47,6 @@ I build open tools for researchers and study how language models behave when the
 
 ### Learning & Community
 
-- ⏱️ **[Operation 1K](https://operation-1k.vercel.app)** — study tracker for 1,000 focused hours to AI engineer: 26 weeks, 656 dated tasks, 253 LeetCode problems
 - 🐶 **[sponsor-the-long-wait](https://github.com/kishormorol/sponsor-the-long-wait)** — sponsor a rescued pet's wait by the month, with an in-browser adoption-wait model
 
 ### Contributions
